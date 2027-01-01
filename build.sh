@@ -56,7 +56,8 @@ export SF_REV SFL_REV GRKIT_REV T3M_REV FL_REV
 # for ProPhoto input). Spectral Film LUT offsets came from scripts/calibrate.py (18% gray -> 18% gray).
 SF_FILMS="portra-400-endura-v1 gold-200-premier-v1 ektar-100-edge-v1 pro-400h-crystal-v1 xtra-400-crystal-v1
 vision3-250d-2383-v1 vision3-500t-supra-v1 portra-800-push2-v1 kodachrome-64-v1 velvia-100-v1 ektachrome-e100-v1
-c200-premier-v1 ultramax-400-ultra-v1 provia-100f-v1"
+c200-premier-v1 ultramax-400-ultra-v1 provia-100f-v1
+portra-160-endura-v1 portra-800-endura-v1 portra-800-push1-v1 vision3-50d-2383-v1 vision3-200t-2393-v1 verita-200d-2383-v1"
 export SF_STOPS=$(python3 -c "import json,sys;print(json.dumps({k:'2.47' for k in sys.argv[1:]}))" $SF_FILMS)
 export SFL_EXP='{"trix-400-mono-v1":0.8125,"red-filter-mono-v1":0.4688,"aerocolor-iv-v1":0.0938,
 "eterna-500t-3523xd-v1":0.0625,"instax-v1":-0.5625,"double-x-5222-mono-v1":0.5312}'

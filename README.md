@@ -1,13 +1,13 @@
 # GRKit film looks for Lightroom
 
 This repo turns the film look collection of [GRKit](https://github.com/ahonn/GRKit) into Lightroom and
-Camera Raw creative profiles. GRKit fits its 30 film looks for Ricoh GR cameras from film simulation
+Camera Raw creative profiles. GRKit fits its 36 film looks for Ricoh GR cameras from film simulation
 LUTs. This repo rebakes the same film and print recipes for Lightroom's color pipeline and embeds
 each one in a `.xmp` profile you can import.
 
 Unofficial. Not affiliated with GRKit, Adobe, Kodak, Fujifilm, Ilford, or Agfa.
 
-![All 30 looks applied to a test chart](docs/looks.png)
+![All 36 looks applied to a test chart](docs/looks.png)
 
 The chart is synthetic (ColorChecker reference colors, a hue sweep and a gray ramp) and the tables are
 decoded from the shipped profiles at Amount 100. Lightroom applies them to raw-processed data, so treat
@@ -51,6 +51,12 @@ and "Film (Film LUTs Collection)".
 | Fujicolor C200 | c200-premier-v1 | spektrafilm | CC BY-SA 4.0, no resale |
 | UltraMax 400 | ultramax-400-ultra-v1 | spektrafilm | CC BY-SA 4.0, no resale |
 | Provia 100F | provia-100f-v1 | spektrafilm | CC BY-SA 4.0, no resale |
+| Portra 160 | portra-160-endura-v1 | spektrafilm | CC BY-SA 4.0, no resale |
+| Portra 800 | portra-800-endura-v1 | spektrafilm | CC BY-SA 4.0, no resale |
+| Portra 800 +1 | portra-800-push1-v1 | spektrafilm | CC BY-SA 4.0, no resale |
+| Vision3 50D | vision3-50d-2383-v1 | spektrafilm | CC BY-SA 4.0, no resale |
+| Vision3 200T | vision3-200t-2393-v1 | spektrafilm | CC BY-SA 4.0, no resale |
+| Verita 200D | verita-200d-2383-v1 | spektrafilm | CC BY-SA 4.0, no resale |
 | Tri-X 400 | trix-400-mono-v1 | Spectral Film LUT | MIT |
 | Tri-X 400 Red Filter | red-filter-mono-v1 | Spectral Film LUT | MIT |
 | Aerocolor IV | aerocolor-iv-v1 | Spectral Film LUT | MIT |
